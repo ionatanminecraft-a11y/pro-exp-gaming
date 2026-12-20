@@ -1,28 +1,84 @@
 * {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  background: #050b1a;
+  background: #050816;
   color: white;
   font-family: Arial, sans-serif;
 }
 
-button {
-  cursor: pointer;
-  transition: 0.3s;
+.app {
+  min-height: 100vh;
+  text-align: center;
 }
 
-button:hover {
-  background: #00bfff !important;
-  transform: scale(1.05);
+header {
+  padding: 35px 15px;
+  background: #080f2b;
+  border-bottom: 2px solid #00aaff;
 }
 
-h1 {
+header h1 {
+  color: #00bfff;
+  font-size: 32px;
   text-shadow: 0 0 15px #008cff;
 }
 
-#root {
-  min-height: 100vh;
+header p {
+  margin-top: 10px;
+  letter-spacing: 4px;
+  color: #aaa;
+}
+
+main {
+  padding: 45px 20px;
+}
+
+main > h2 {
+  color: #00bfff;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+main > p {
+  color: #bbb;
+  margin-bottom: 35px;
+}
+
+.gaming-card {
+  max-width: 500px;
+  margin: 25px auto;
+  padding: 30px 20px;
+  background: #101a35;
+  border: 1px solid #008cff;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #00447755;
+}
+
+.gaming-card h2 {
+  color: #00bfff;
+  margin-bottom: 15px;
+}
+
+.gaming-card p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #008cff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+footer {
+  padding: 25px;
+  color: #777;
+  border-top: 1px solid #12345a;
 }

@@ -1,47 +1,36 @@
 
+
 import React from 'react';
 
-export default function App() {
+function App() {
   return (
-    <div style={{
-      minHeight: '100vh',
-      background: '#050b1a',
-      color: 'white',
-      fontFamily: 'Arial',
-      textAlign: 'center',
-      padding: '40px 20px'
-    }}>
-      <h1 style={{
-        color: '#00aaff',
-        fontSize: '38px',
-        textShadow: '0 0 20px #008cff'
-      }}>
-        PRO EXP GAMING
-      </h1>
+    <div className="app">
+      <header>
+        <h1>PRO EXP GAMING</h1>
+        <p>LEVEL UP YOUR GAME</p>
+      </header>
 
-      <p>WELCOME TO THE ULTIMATE GAMING COMMUNITY</p>
+      <main>
+        <h2>WELCOME GAMER</h2>
+        <p>Your ultimate gaming community starts here.</p>
 
-      <div style={{
-        maxWidth: '400px',
-        margin: '40px auto',
-        padding: '25px',
-        border: '1px solid #008cff',
-        borderRadius: '15px',
-        background: '#101b35'
-      }}>
-        <h2>JOIN THE COMMUNITY</h2>
-        <p>Gaming • Friends • Competition</p>
-        <button style={{
-          background: '#008cff',
-          color: 'white',
-          padding: '14px 30px',
-          border: 'none',
-          borderRadius: '8px',
-          fontSize: '16px'
-        }}>
-          COMING SOON
-        </button>
-      </div>
+        <div className="gaming-card">
+          <h2>🎮 JOIN THE COMMUNITY</h2>
+          <p>Meet gamers. Share experiences. Level up.</p>
+          <button>COMING SOON</button>
+        </div>
+
+        <div className="gaming-card">
+          <h2>⚡ PRO EXP NEWS</h2>
+          <p>Gaming updates and exciting announcements.</p>
+        </div>
+      </main>
+
+      <footer>
+        © 2026 PRO EXP GAMING
+      </footer>
     </div>
   );
 }
+
+export default App;
